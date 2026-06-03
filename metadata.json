@@ -1,0 +1,8 @@
+{
+  "name": "Remix: My book",
+  "description": "A premium personal digital library, reader, and knowledge hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,61 @@
+/* Global CSS variables defining Light, Dark, and AMOLED modes with opacities */
+:root {
+  /* Default: Light Mode */
+  --bg-color: rgba(251, 249, 246, 0.85);
+  --surface-color: rgba(255, 255, 255, 0.7);
+  --text-color: #1D1B1E;
+  --secondary-text-color: #5D4037;
+  --border-color: rgba(242, 237, 231, 0.8);
+  --backdrop-blur: 16px;
+  --surface-elevation: 2px;
+  --bg-opacity: 0.85;
+  --surface-opacity: 0.70;
+}
+
+[data-theme='dark'] {
+  --bg-color: rgba(20, 22, 25, 0.75);
+  --surface-color: rgba(30, 33, 36, 0.6);
+  --text-color: #E4E6EA;
+  --secondary-text-color: #9EA3A9;
+  --border-color: rgba(47, 50, 55, 0.5);
+  --backdrop-blur: 24px;
+  --surface-elevation: 6px;
+  --bg-opacity: 0.75;
+  --surface-opacity: 0.60;
+}
+
+[data-theme='amoled'] {
+  --bg-color: rgba(0, 0, 0, 0.9);
+  --surface-color: rgba(18, 18, 18, 0.8);
+  --text-color: #FFFFFF;
+  --secondary-text-color: #8C8C8C;
+  --border-color: rgba(36, 36, 36, 0.7);
+  --backdrop-blur: 12px;
+  --surface-elevation: 0px;
+  --bg-opacity: 0.90;
+  --surface-opacity: 0.80;
+}
+
+/* Glassmorphic Component Styles applying these variables */
+.glass-container {
+  background-color: var(--bg-color);
+  backdrop-filter: blur(var(--backdrop-blur));
+  -webkit-backdrop-filter: blur(var(--backdrop-blur));
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.glass-surface {
+  background-color: var(--surface-color);
+  backdrop-filter: blur(var(--backdrop-blur));
+  -webkit-backdrop-filter: blur(var(--backdrop-blur));
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 var(--surface-elevation) 15px rgba(0, 0, 0, 0.1);
+}
+
+.subtle-border {
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--border-color);
+}
